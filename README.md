@@ -616,4 +616,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/dhruv2311-dot/Leetcode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/dhruv2311-dot/Leetcode/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
